@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact form for Santosh Koiri.">
+  <title>Contact | Santosh Koiri</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared header and navigation used across all pages. -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Santosh<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main contact-main">
+    <section class="content-section">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h1>Contact Me</h1>
+      <p class="lead">Have a question, an idea or an opportunity to collaborate? Send a message using the form below.</p>
+    </section>
+
+    <section class="form-card">
+      <!-- Front-end form layout; no server-side submission handler is configured. -->
+      <form action="#" method="post">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p class="form-note">This is a front-end assignment form. It is not connected to a server yet.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Santosh Koiri. Built with semantic HTML and CSS.</p>
+  </footer>
+</body>
+</html>
