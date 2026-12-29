@@ -320,6 +320,27 @@ textarea:focus {
   font-size: 0.88rem;
 }
 
+.error {
+  margin: 12px 0;
+  padding: 11px 12px;
+  border-radius: 7px;
+  background: #fdecea;
+  color: #b71c1c;
+}
+
+.success {
+  margin: 16px 0;
+  padding: 22px 28px;
+  border: 1px solid #a9d8ad;
+  border-radius: 12px;
+  background: #d0f1d2;
+}
+
+.success h2,
+.success p {
+  margin-top: 0;
+}
+
 footer {
   margin-top: 40px;
   padding: 22px 20px;
